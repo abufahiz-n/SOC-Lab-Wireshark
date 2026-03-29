@@ -1,4 +1,4 @@
-# SOC-Lab-Wireshark# SOC Lab: Attacker–Victim–Monitor Environment with Wireshark
+SOC Lab: Attacker–Victim–Monitor Environment with Wireshark
 
 ## Objective
 Simulate cyberattacks in a controlled lab and analyze them using Wireshark, mimicking SOC detection workflows.
